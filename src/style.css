@@ -70,3 +70,12 @@ main{animation:pageArrive .55s ease-out both}
   .hero-bottom{position:absolute;height:42px}
 }
 @media(prefers-reduced-motion:reduce){.hero-photo{animation:none!important;transform:none!important}}
+
+/* Keep the focus and embedded labels of the supplied images in view. */
+.page-hero:before{background-position:var(--page-image-position,center)!important}
+.page-image-label{position:absolute;z-index:2;top:16px;right:max(18px,calc((100% - 1200px)/2));padding:5px 9px;background:rgba(18,53,33,.92);color:#fff;font-size:9px;line-height:1.3;letter-spacing:.025em}
+.image-block img[src*="who-we-are"]{object-position:center top}
+.image-block img,.programme-photo img{animation:imageDrift 30s ease-in-out infinite alternate;transform-origin:center}
+@media(max-width:850px){.page-image-label{top:12px;right:14px}}
+@media(max-width:600px){.page-image-label{top:10px;right:10px;font-size:9px}}
+@media(prefers-reduced-motion:reduce){.image-block img,.programme-photo img{animation:none!important;transform:none!important}}
