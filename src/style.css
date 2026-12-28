@@ -79,3 +79,40 @@ main{animation:pageArrive .55s ease-out both}
 @media(max-width:850px){.page-image-label{top:12px;right:14px}}
 @media(max-width:600px){.page-image-label{top:10px;right:10px;font-size:9px}}
 @media(prefers-reduced-motion:reduce){.image-block img,.programme-photo img{animation:none!important;transform:none!important}}
+
+/* Editorial refresh: a calmer, more confident community organisation identity. */
+:root{--forest:#164b30;--forest-dark:#103923;--leaf:#7aa64a;--gold:#c99a42;--cream:#f7f5ec;--charcoal:#25332b;--muted:#65736a;--line:#e4e8df}
+body{font-size:15px;line-height:1.72}
+.header{position:sticky;top:0;box-shadow:0 8px 24px rgba(22,51,32,.045)}
+.brand-mark{border-radius:12px;background:#f3f6ef;border:0;width:46px;height:46px}
+.nav{gap:clamp(12px,1.55vw,22px)}
+.nav-link{font-size:11px;letter-spacing:.005em}
+.nav-link.nav-featured{background:var(--forest);color:#fff;padding:10px 14px;border-radius:4px}
+.nav-link.nav-featured:hover,.nav-link.nav-featured.active{background:var(--forest-dark);color:#fff}
+.nav-link:focus-visible,.button:focus-visible,.mobile-toggle:focus-visible,a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible{outline:3px solid #d6aa58;outline-offset:4px;border-radius:3px}
+.home-hero{isolation:isolate}
+.hero-copy h1{max-width:740px;letter-spacing:-.045em;line-height:1.08}
+.hero-copy>p{font-size:15px;line-height:1.75}
+.hero-actions .button{min-height:50px}
+.home-beliefs{background:var(--cream);border-bottom:1px solid #e8e7dc}
+.home-beliefs-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:70px;padding:38px 0}
+.home-beliefs article+article{border-left:1px solid #dfe3d8;padding-left:54px}
+.home-beliefs article>span{display:block;color:var(--forest);font-size:10px;font-weight:800;letter-spacing:.16em}
+.home-beliefs article p{margin:9px 0 0;color:#47564b;font-size:14px;line-height:1.75}
+.home-beliefs article a{display:inline-flex;align-items:center;gap:8px;color:var(--forest);font-size:12px;font-weight:700;margin-top:12px}
+.section-pad{padding-top:96px;padding-bottom:96px}
+.section-title h2,.intro-copy h2,.profile-grid h2,.feature-content h2,.approach-head h2{letter-spacing:-.04em;line-height:1.12}
+.programme-card,.involve-card,.resource-card,.planned-card{border-radius:8px;overflow:hidden;transition:transform .25s ease,box-shadow .25s ease}
+.programme-card:hover,.involve-card:hover{transform:translateY(-4px);box-shadow:0 16px 35px rgba(26,54,34,.1)}
+.programme-photo img,.image-block img{transition:transform .5s ease}
+.programme-card:hover .programme-photo img,.image-block:hover img{transform:scale(1.035)}
+.page-hero{min-height:420px}
+.page-hero:before{background-image:linear-gradient(90deg,rgba(9,41,23,.84),rgba(9,41,23,.28)),var(--page-image)}
+.page-hero h1{letter-spacing:-.045em;line-height:1.08}
+.footer{background:#123a25}
+.footer-main{padding-top:68px;padding-bottom:52px}
+.footer-bottom{padding:18px 0}
+@media(max-width:1100px){.nav{gap:12px}.nav-link{font-size:10px}.home-beliefs-grid{gap:38px}.home-beliefs article+article{padding-left:32px}}
+@media(max-width:850px){.header{position:relative}.nav{gap:0}.home-beliefs-grid{grid-template-columns:1fr;gap:22px;padding:28px 0}.home-beliefs article+article{border-left:0;border-top:1px solid #dfe3d8;padding:20px 0 0}.section-pad{padding-top:72px;padding-bottom:72px}}
+@media(max-width:600px){.home-beliefs-grid{gap:18px}.home-beliefs article p{font-size:13px}.section-pad{padding-top:62px;padding-bottom:62px}.page-hero{min-height:350px}.hero-copy h1{letter-spacing:-.035em}}
+@media(prefers-reduced-motion:reduce){.programme-card,.involve-card,.programme-photo img,.image-block img{transition:none!important}}
